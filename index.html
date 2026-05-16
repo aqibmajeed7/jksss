@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JKSSS (Special Scholarship Scheme)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-left">
+            <span class="icon">🎓</span>
+            <h1>Special Scholarship Scheme for J&K (JKSSS)</h1>
+        </div>
+    </header>
+
+    <!-- Hero Section with Background -->
+    <section class="hero-section">
+        <div class="login-container">
+            <div class="login-header">
+                <h2>🔒 Sign In</h2>
+            </div>
+            <div class="login-body">
+                <form class="login-form" action="dashboard.html" autocomplete="off">
+                    <input type="email" placeholder="Candidate Email" class="input-field" value="" required
+                        autocomplete="new-password">
+                    <input type="password" placeholder="Password" class="input-field" value="" required
+                        autocomplete="new-password">
+
+                    <div class="captcha-container">
+                        <div class="captcha-img">
+                            <span id="captchaRefresh" style="cursor: pointer;" title="Refresh Captcha">🔄</span>
+                            <span id="captchaText" style="margin-left: 10px;">W F Y I</span>
+                        </div>
+                        <input type="text" placeholder="Enter Captcha" class="input-captcha">
+                    </div>
+
+                    <div class="login-actions">
+                        <a href="#" class="forgot-pwd">Forgot Password</a>
+                        <button type="submit" class="sign-in-btn">➜ Sign in</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- General Instructions Section -->
+    <section class="instructions-section">
+        <div class="instructions-header">
+            <h2>✔ General Instructions</h2>
+        </div>
+        <div class="instructions-list">
+            <div class="instruction-item">
+                <p>For JKSSS Students who have taken Admission On their Own: The portal has been open for
+                    Medical/BDS/JEE Students to upload the documents on or before 14th April 2026</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>INFORMATION FOR THE STUDENTS WHO HAVE TAKEN ADMISSION ON THEIR OWN IN PROFESSIONAL STREAM COURSES ON
+                    MERIT BASIS IN IITs / NITs / CENTRAL UNIVERSITIES CLAT AND IN GENERAL STREAM COURSES (SUBJECT TO
+                    CUET) IN DELHI UNIVERSITY / JAMIA UNIVERSITY / ALIGARH MUSLIM UNIVERSITY AND OTHER CENTRAL
+                    UNIVERSITIES ACADEMIC SESSION 2025-26</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>The Indian Army under Operation Sadbhavana is offering Special JKSSS Army Scholarship for the youth
+                    of J&K. Eligible candidates can apply through the dedicated portal before December 15, 2025.</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>As per the Academic Calendar 2025-26, the last date for admission in Engineering & Management courses
+                    has been extended upto September 15, 2025. For other courses, the last date of admission of concern
+                    University/College is as applicable.</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Revised Diploma (Lateral Entry) Calendar of Events for AY 2025-26</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Advertisement for Diploma (Lateral Entry) PM-USP JKSSS Student 2025-26 (English)</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Advertisement for Diploma (Lateral Entry) PM-USP JKSSS Student 2025-26 (Hindi)</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Attention Delhi University (DU) aspirant:- DU CSAS portal is open. Please ensure that your choices on
+                    the DU CSAS portal and the JKSSS portal must be the same for seat allotment. Mismatched choices will
+                    not be considered for seat allotment and admission by DU.</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Revised Calendar of Events - HSC (10+2)</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Frequently Asked Questions (FAQs) For Aspirants Academic Year 2025-26</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>For candidates whose documents have been verified, the choice filling option is currently available
+                    on the JKSSS portal.</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>List of Facilitation Center's & ICT's</p>
+                <span class="new-badge">NEW</span>
+            </div>
+            <div class="instruction-item">
+                <p>Document verification has started at Facilitation-cum-Document Verification Centres (FDVC). All the
+                    registered students are advised to get their documents verified as soon as possible.</p>
+                <span class="new-badge">NEW</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        * To continue with the Registration Process, please check your registered Email in "Inbox/Spam/Junk" folder
+    </footer>
+
+    <script>
+        function generateCaptcha() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+            let captcha = '';
+            for (let i = 0; i < 4; i++) {
+                captcha += chars.charAt(Math.floor(Math.random() * chars.length)) + ' ';
+            }
+            document.getElementById('captchaText').innerText = captcha.trim();
+        }
+
+        window.onload = function () {
+            generateCaptcha();
+        };
+
+        document.getElementById('captchaRefresh').addEventListener('click', generateCaptcha);
+    </script>
+</body>
+
+</html>

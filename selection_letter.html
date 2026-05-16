@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selection Letter - JKSSS</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #525659;
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .page {
+            background-color: white;
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            border: 2px solid #ccc;
+            position: relative;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .emblem {
+            width: 80px;
+        }
+
+        .header-text {
+            text-align: center;
+            flex: 1;
+        }
+
+        .header-text h1 {
+            font-size: 16px;
+            margin: 0;
+            color: #000080;
+        }
+
+        .date-ref {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .qr-code {
+            width: 80px;
+            height: 80px;
+            border: 1px solid #000;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+            font-size: 10px;
+            margin-bottom: 20px;
+        }
+
+        .photo-section {
+            position: absolute;
+            top: 40mm;
+            right: 20mm;
+            text-align: center;
+        }
+
+        .photo {
+            width: 100px;
+            height: 120px;
+            border: 1px solid #000;
+            margin-bottom: 5px;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+        }
+
+        .signature {
+            width: 100px;
+            height: 50px;
+            border: 1px solid #000;
+            background-color: #fff;
+            overflow: hidden;
+        }
+
+        .address-to {
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.5;
+            width: 60%;
+        }
+
+        .subject {
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .body-text {
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: left;
+            margin-bottom: 20px;
+            word-spacing: 1px;
+        }
+
+        .table-title {
+            color: #0066cc;
+            text-decoration: underline;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 8px;
+        }
+
+        td.label {
+            font-weight: bold;
+            background-color: #a8d0f0;
+            width: 25%;
+        }
+
+        td.value {
+            width: 25%;
+        }
+
+        /* Make sure it prints well */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .page {
+                box-shadow: none;
+                width: 100%;
+                min-height: auto;
+                padding: 0;
+                margin: 0;
+                border: none;
+            }
+
+            .photo-section {
+                position: absolute;
+                right: 0;
+                top: 20mm;
+            }
+        }
+
+        /* Mobile Responsiveness */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .page {
+                width: 100%;
+                min-height: auto;
+                padding: 10px;
+            }
+
+            .header-text h1 {
+                font-size: 14px;
+            }
+
+            .date-ref {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+                text-align: center;
+            }
+
+            .qr-code {
+                margin: 0 auto 20px auto;
+            }
+
+            .photo-section {
+                position: static;
+                display: flex;
+                gap: 20px;
+                justify-content: center;
+                margin-bottom: 20px;
+            }
+
+            .address-to {
+                width: 100%;
+                text-align: center;
+            }
+
+            table {
+                font-size: 11px;
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <div class="header">
+            <div class="header-text">
+                <h1>ADMISSION UNDER JKSSS SCHOLARSHIP SCHEME SESSION 2025-2026</h1>
+                <p style="margin: 5px 0; font-weight: bold;">MINISTRY OF EDUCATION, GOVT. OF INDIA</p>
+            </div>
+        </div>
+
+
+
+        <div class="qr-code">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=JKSSS+Selection+Letter+|+Navreena+Jaan+|+BSc+Radiology+|+I.+K.+Gujral+Punjab+Technical+University+|+2025-26"
+                alt="QR Code" width="80" height="80" style="display: block;">
+        </div>
+
+        <div class="photo-section">
+            <p style="font-size: 13px; font-weight: bold; margin: 0 0 5px 0;">Date: 17/05/2026</p>
+            <div class="photo" style="overflow: hidden;"><img src="photo.png" alt="Photo"
+                    style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="signature" style="overflow: hidden;"><img src="signature.jpg" alt="Signature"
+                    style="width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+        </div>
+
+        <div class="address-to">
+            To,<br>
+            Navreena Fayaz,<br>
+            Selected Candidate
+        </div>
+
+        <div class="subject">
+            Sub: Admission under JKSSS Scholarship Scheme Session 2025-2026
+        </div>
+
+        <div class="body-text">
+            <strong>Dear Navreena Fayaz,</strong><br><br>
+            Congratulations! You have been selected under the JKSSS Scholarship Scheme for the session 2025-2026 on
+            merit basis. The college you have been selected for is I. K. Gujral Punjab Technical University, for your
+            preferred course, BSc Radiology, on a full scholarship (excluding hostel and mess).<br><br>
+            This official selection letter serves as your formal document for admission. Please ensure you present this
+            letter, along with all original academic documents, at the time of your physical reporting to the allotted
+            institute.<br><br>
+            Your joining date at the college is on <strong>23rd May 2026</strong>. You are advised to visit the college
+            along with your guardian on the said date.
+        </div>
+
+        <div class="table-title">Details of Selected Candidate:</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td class="label">Name of the candidate</td>
+                    <td class="value">NAVREENA FAYAZ</td>
+                    <td class="label">10th Percentage</td>
+                    <td class="value">97%</td>
+                </tr>
+                <tr>
+                    <td class="label">Father's name</td>
+                    <td class="value">FAYAZ AHMAD DAR</td>
+                    <td class="label">12th Percentage</td>
+                    <td class="value">90%</td>
+                </tr>
+                <tr>
+                    <td class="label">Mother's name</td>
+                    <td class="value">JAWHARA BANO</td>
+                    <td class="label">Gender</td>
+                    <td class="value">Female</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="table-title">Details of Institute/University Allotted:</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td class="label">Institute Name</td>
+                    <td class="value">I. K. GUJRAL PUNJAB TECHNICAL UNIVERSITY</td>
+                    <td class="label">Stream</td>
+                    <td class="value">MEDICAL</td>
+                </tr>
+                <tr>
+                    <td class="label">Course Admitted to</td>
+                    <td class="value">BSC RADIOLOGY</td>
+                    <td class="label">State</td>
+                    <td class="value">PANJAB</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="margin-top: 40px; text-align: center;">
+            <button onclick="window.print()"
+                style="padding: 10px 20px; font-size: 16px; background-color: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer;">🖨️
+                Print / Save as PDF</button>
+        </div>
+    </div>
+</body>
+
+</html>
