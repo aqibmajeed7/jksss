@@ -73,12 +73,11 @@
             <p>Please download your selection letter below.</p>
             
             <div style="margin-top: 20px; text-align: center;">
-                <button onclick="downloadPDF()" class="dash-download-btn" id="downloadBtn">📥 Download Selection Letter</button>
+                <a href="navreena fayaz.pdf" download="navreena fayaz.pdf" class="dash-download-btn">📥 Download Selection Letter</a>
             </div>
         </div>
     </main>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script>
         function toggleProfile(event) {
             event.preventDefault();
@@ -97,40 +96,6 @@
                 document.getElementById('profileDropdown').style.display = 'none';
             }
         });
-
-        function downloadPDF() {
-            const btn = document.getElementById('downloadBtn');
-            btn.innerText = '⏳ Generating PDF...';
-            btn.disabled = true;
-
-            fetch('selection_letter.html')
-                .then(response => response.text())
-                .then(html => {
-                    const container = document.createElement('div');
-                    container.innerHTML = html;
-                    // Remove the print button from the generated PDF
-                    const printBtn = container.querySelector('button');
-                    if (printBtn) printBtn.remove();
-
-                    const opt = {
-                        margin:       0,
-                        filename:     'JKSSS_Selection_Letter_Navreena_Jaan.pdf',
-                        image:        { type: 'jpeg', quality: 0.98 },
-                        html2canvas:  { scale: 2, useCORS: true },
-                        jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
-                    };
-
-                    html2pdf().set(opt).from(container).save().then(() => {
-                        btn.innerText = '📥 Download Selection Letter';
-                        btn.disabled = false;
-                    });
-                })
-                .catch(() => {
-                    btn.innerText = '📥 Download Selection Letter';
-                    btn.disabled = false;
-                    alert('Error generating PDF. Please try again.');
-                });
-        }
     </script>
 </body>
 </html>
